@@ -1,0 +1,12 @@
+# NetBeans specific
+nbproject/private/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# Build output
+build/
+
+# Compiled class files
+*.class

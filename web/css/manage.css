@@ -1,0 +1,61 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 6 dic 2026, 20:01:56
+    Author     : Pvzbf
+*/
+
+.report-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px 18px;
+    cursor: pointer;
+}
+
+.report-head h3 {
+    margin: 0;
+}
+
+.report-head span {
+    font-size: 0.9rem;
+}
+
+.report-head::after {
+    content: "\25BC";
+    margin-left: auto;
+    color: #1f7acb;
+}
+
+.report.open .report-head::after {
+    content: "\25B2";
+}
+
+.details {
+    display: none;
+    margin-top: 10px;
+    padding-top: 8px;
+    border-top: 1px solid #8fb2cf;
+}
+
+.report.open .details {
+    display: block;
+}
+
+.delete-btn {
+    margin: 12px 0 0 8px;
+    padding: 8px 20px;
+    border: none;
+    border-radius: 0.4rem;
+    background-color: #b3261e;
+    color: white;
+    font-size: 0.9rem;
+    cursor: pointer;
+}
+
+.delete-btn:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}

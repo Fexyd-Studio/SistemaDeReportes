@@ -1,0 +1,22 @@
+form {
+    max-width: 980px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 60px;
+    align-content: start;
+}
+
+.field.full {
+    grid-column: 1 / -1;
+}
+
+input[type="submit"] {
+    grid-column: 1 / -1;
+    justify-self: center;
+}
+
+@media (max-width: 800px) {
+    form {
+        grid-template-columns: 1fr;
+    }
+}

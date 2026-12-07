@@ -1,0 +1,97 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 6 dic 2026, 19:42:36
+    Author     : Pvzbf
+*/
+
+form {
+    flex: 1;
+    width: 100%;
+    max-width: 420px;
+    box-sizing: border-box;
+    margin: 30px auto 50px;
+    padding: 0 20px;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+}
+
+.pair {
+    display: flex;
+    gap: 16px;
+}
+
+.pair .field {
+    flex: 1;
+}
+
+label {
+    display: block;
+    margin: 16px 0 5px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #1f7acb;
+}
+
+label h2,
+label h4 {
+    margin: 0 0 5px;
+    text-align: left;
+    font-size: inherit;
+    color: inherit;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="email"],
+input[type="password"],
+select,
+textarea,
+.options {
+    width: 100%;
+    box-sizing: border-box;
+    border: none;
+    border-radius: 0.4rem 0.4rem 0 0;
+    background-color: #bdd5e8;
+    box-shadow: 2px 2px 3px rgba(0, 0, 0, 0.3);
+    font-size: 0.95rem;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="email"],
+input[type="password"],
+select {
+    height: 36px;
+    padding: 0 10px;
+}
+
+textarea {
+    height: 120px;
+    padding: 10px;
+    resize: none;
+    font-family: inherit;
+}
+
+.options {
+    min-height: 36px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px 18px;
+    padding: 6px 10px;
+}
+
+.options label {
+    margin: 0;
+    font-size: 0.9rem;
+    font-weight: normal;
+    text-transform: none;
+    color: #1b3a57;
+}

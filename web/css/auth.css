@@ -1,0 +1,142 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 6 dic 2026, 19:55:50
+    Author     : Pvzbf
+*/
+
+.auth {
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    padding: 100px 20px 40px;
+    background: linear-gradient(to bottom, #eaf6ff 0%, #eaf6ff 50%, #7db8ea 75%, #4d88bf 100%);
+}
+
+.auth .card {
+    position: relative;
+    width: 100%;
+    max-width: 640px;
+    box-sizing: border-box;
+    padding: 100px 60px 40px;
+    border-radius: 1.2rem;
+    background: linear-gradient(to bottom, #4a7ba6, #1e5b94);
+    box-shadow: 3px 3px 6px rgba(0, 0, 0, 0.3);
+}
+
+.auth .avatar {
+    position: absolute;
+    top: -70px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 140px;
+    height: 140px;
+    object-fit: contain;
+    
+    border: 2px solid #666;
+    border-radius: 50%;
+    background-color: #eee;
+}
+
+.auth form {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.auth .field {
+    display: flex;
+    flex-direction: column;
+}
+
+.auth label {
+    display: block;
+    margin: 22px 0 8px;
+    padding-left: 6px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #10243a;
+}
+
+.auth input[type="email"],
+.auth input[type="password"] {
+    width: 100%;
+    height: 52px;
+    box-sizing: border-box;
+    padding: 0 24px;
+    border: none;
+    border-radius: 1rem;
+    background-color: #96cbf6;
+    color: #10243a;
+    font-size: 0.95rem;
+}
+
+.auth input:-webkit-autofill {
+    -webkit-box-shadow: 0 0 0 1000px #96cbf6 inset;
+    -webkit-text-fill-color: #10243a;
+}
+
+.auth input::placeholder {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    color: #2a4057;
+}
+
+.auth input:focus {
+    outline: 2px solid #eaf6ff;
+}
+
+.auth input[type="submit"] {
+    display: block;
+    width: 100%;
+    margin: 32px 0 0;
+    padding: 16px;
+    border: none;
+    border-radius: 1rem;
+    background-color: #5aaff9;
+    color: #1b2a38;
+    font-size: 1.4rem;
+    font-weight: bold;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+.auth .links {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.auth .links a {
+    flex: 1;
+    padding: 10px;
+    border: 2px solid #96cbf6;
+    border-radius: 1rem;
+    text-align: center;
+    text-transform: uppercase;
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: bold;
+    color: #eaf6ff;
+}
+
+.auth .message {
+    width: auto;
+    margin: 0 0 6px;
+    border-radius: 1rem;
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    .auth .card {
+        padding: 100px 24px 30px;
+    }
+
+    .auth .links {
+        flex-direction: column;
+    }
+}
